@@ -3,6 +3,7 @@
 #include "stringManipulation.h"
 #include "table.h"
 #include "wifiStuff.h"
+#include "input.h"
 
 #define WIDTH 400
 #define HEIGHT 600
@@ -32,6 +33,12 @@ int main(void){
 //read the function name :)
 	getWifiNames();
 
+// to enable the input processing
+	bool enable_input = false;
+
+// password that will be inputed
+	char password[20] = "";
+
 //////////////////// testing /////////////////////////
 
 	while(!WindowShouldClose()){
@@ -46,8 +53,12 @@ int main(void){
 			drawWifiCell(comic_font, wifi_names);
 			
 			// check which wifi was clicked on 
-			selectWifi(wifi_names);
+			selectWifi(wifi_names, &enable_input);
+			
+			// process input
+			inputText(targeted_wifi_cell, &enable_input, password);
 
+			printf("pass : %s\n", password);
 		EndDrawing();
 
 	}

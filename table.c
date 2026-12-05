@@ -3,6 +3,7 @@
 //extern variables
 int number_of_wifi;
 char* targeted_wifi_name;
+Rectangle targeted_wifi_cell;
 Rectangle wifi_cells[12];
 
 void initNumberOfWifi(int number){
@@ -84,11 +85,14 @@ void drawWifiCell(Font font, char wifi_name[12][50] ){
 	}
 }
 
-void selectWifi(char wifi_names[12][50]){
+void selectWifi(char wifi_names[12][50], bool* enable_input){
 	for(int i=0; i< size(wifi_cells); i++){
 		if(CheckCollisionPointRec(GetMousePosition(), wifi_cells[i]) && IsMouseButtonPressed(MOUSE_LEFT_BUTTON)){
+			// gets the cell that was clicked on  and the name
+			targeted_wifi_cell = wifi_cells[i];
 			targeted_wifi_name = wifi_names[i];
 			printf("clicked on : %s\n", targeted_wifi_name); 
+			*enable_input = true;
 		}
 	}
 }

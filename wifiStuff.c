@@ -22,10 +22,8 @@ void getWifiNames(){
 		printf("wifi : %s\n", wifi_names[wifi_total_number]);
 		if(wifi_total_number < 11){
 			wifi_total_number++;
-			
 			printf("wifi total number : %d\n", wifi_total_number);
 		}
-		
 	}
 	fclose(wifi_logs);
 }

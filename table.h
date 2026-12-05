@@ -1,6 +1,7 @@
 #pragma once
 #include <raylib.h>
 #include <stdio.h>
+
 #define size(x) sizeof(x)/sizeof(x[0])
 
 extern int number_of_wifi;
@@ -21,4 +22,4 @@ void drawNumberOfWifi(Font font);
 void drawWifiCell(Font font, char wifi_name[12][50] );
 
 // input processing
-void selectWifi(char wifi_names[12][50]);
+void selectWifi(char wifi_names[12][50], bool* enable_input);
