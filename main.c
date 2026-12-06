@@ -59,6 +59,9 @@ int main(void){
 			inputText(targeted_wifi_cell, &enable_input, password);
 
 			printf("pass : %s\n", password);
+
+			drawPasswordPrompt(&enable_input, comic_font , password, targeted_wifi_name);
+
 		EndDrawing();
 
 	}

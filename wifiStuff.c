@@ -18,6 +18,7 @@ void getWifiNames(){
 	while(fgets(line, sizeof(line), wifi_logs)){
 		for(int i=0; i< size(line); i++){
 			wifi_names[wifi_total_number][i] = line[i];
+
 		}
 		printf("wifi : %s\n", wifi_names[wifi_total_number]);
 		if(wifi_total_number < 11){
@@ -25,6 +26,11 @@ void getWifiNames(){
 			printf("wifi total number : %d\n", wifi_total_number);
 		}
 	}
+
+	for(int i =0; i<wifi_total_number; i++){
+		removeSpaces(wifi_names[i]);
+	}
+	
 	fclose(wifi_logs);
 }
 

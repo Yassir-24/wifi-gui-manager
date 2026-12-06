@@ -1,6 +1,7 @@
+#pragma once
 #include <stdio.h>
 
-char* removeSpaces();
+char* removeSpaces(char string[]);
 int getStringLen(char* string);
 
 

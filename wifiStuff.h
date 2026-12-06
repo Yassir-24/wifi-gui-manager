@@ -2,6 +2,7 @@
 #include <raylib.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include "stringManipulation.h"
 
 #define size(x) sizeof(x)/sizeof(x[0])
 
