@@ -19,13 +19,13 @@ void inputText(Rectangle box, bool* enable_input, char* txt){
 			}
 			*txt_ptr = key;
 			*++txt_ptr = '\0';
-		}else if (IsKeyPressed(KEY_BACKSPACE) == KEY_BACKSPACE){
-	////////// this is not working gotta fix -_-
+		}else if (IsKeyPressed(KEY_BACKSPACE) && txt[0] != '\0'){
+
 			char* txt_ptr = txt;
 			while( *txt_ptr != '\0'){
 				txt_ptr++;
 			}
-			*--txt_ptr = '\0';		
+			*--txt_ptr = '\0';
 		}
 	}
 
