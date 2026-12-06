@@ -1,4 +1,5 @@
 # A wifi gui for networkmanager on linux
+### Disclaimer : It only works if you re going to connect to a new wifi, if you wish to try it you need to remove the wifi from already registred wifis in settings. Also the project has some extern variables not used, still working on it :).
 using : 
 - raylib : https://github.com/raysan5/raylib
 - networkmanager : https://gitlab.freedesktop.org/NetworkManager/NetworkManager?anubis_answer=grape
